@@ -37,9 +37,11 @@
 <p>Only if <strong>you</strong> pick an AI provider in Options and save your key or URL, Clustr sends the following each time tabs are sorted:</p>
 <ul>
 <li>a short tab number, the <strong>tab title</strong> (cut to 120 characters) and the <strong>hostname</strong> (for example <code>booking.com</code>) for each tab being sorted;</li>
-<li>the <strong>full URL</strong>, without login details or the <code>#</code> part, <strong>only if you turn on</strong> "Send full URLs" (off by default);</li>
+<li>the <strong>full URL</strong>, including its path and query string but without login details or the <code>#</code> part, <strong>only if you turn on</strong> "Send full URLs" (off by default);</li>
 <li>the names of your existing groups, so they can be reused.</li>
 </ul>
+<p>The path and query string can contain tokens or personal data. Sending full URLs is off by default. With this setting off, tab titles and hostnames are sent instead of full URLs.</p>
+<p>With Auto mode enabled, Clustr can automatically send tab titles and hostnames to your chosen provider after tabs load, including tabs in windows you are not focused on.</p>
 <p>This goes <strong>only</strong> to the provider endpoint you chose:</p>
 <ul>
 <li>Google Gemini (<code>generativelanguage.googleapis.com</code>),</li>
