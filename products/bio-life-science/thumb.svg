@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Bio and Life Science">
+  <rect width="640" height="360" fill="#05060a"/>
+  <circle cx="200" cy="180" r="70" fill="none" stroke="#D6B36E" stroke-width="2"/>
+  <circle cx="200" cy="180" r="48" fill="none" stroke="#8FB4FF" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <path d="M188 150c18 8 24 28 12 46" fill="none" stroke="#D6B36E" stroke-width="2"/>
+  <path d="M212 150c-18 8-24 28-12 46" fill="none" stroke="#8FB4FF" stroke-width="2"/>
+  <rect x="340" y="90" width="220" height="52" rx="10" fill="#171B24" stroke="#262B38"/>
+  <text x="450" y="122" text-anchor="middle" fill="#F2F4F8" font-family="Inter,sans-serif" font-size="16">Evidence review</text>
+  <rect x="340" y="154" width="220" height="52" rx="10" fill="#171B24" stroke="#262B38"/>
+  <text x="450" y="186" text-anchor="middle" fill="#F2F4F8" font-family="Inter,sans-serif" font-size="16">Trial landscape</text>
+  <rect x="340" y="218" width="220" height="52" rx="10" fill="#171B24" stroke="#262B38"/>
+  <text x="450" y="250" text-anchor="middle" fill="#F2F4F8" font-family="Inter,sans-serif" font-size="16">Human decision</text>
+  <path d="M270 180 H332" stroke="#D6B36E" stroke-width="2"/>
+</svg>
