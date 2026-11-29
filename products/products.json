@@ -1,6 +1,7 @@
 {
  "categories": [
   "SaaS",
+  "Research",
   "Web Apps",
   "Desktop Apps",
   "Mobile Apps",
@@ -16,6 +17,10 @@
     {
      "label": "Write to rickard@kumobits.com",
      "url": "mailto:rickard@kumobits.com"
+    },
+    {
+     "label": "Open Prospekto",
+     "url": "https://prospekto.kumobits.com/"
     }
    ],
    "name": "Prospekto",
@@ -26,6 +31,48 @@
    "status": "building",
    "status_label": "Building",
    "what": "Find named decision makers in Nordic B2B marketing and sales. Every record carries a source URL."
+  },
+  {
+   "categories": [
+    "Research"
+   ],
+   "links": [
+    {
+     "label": "Write to rickard@kumobits.com",
+     "url": "mailto:rickard@kumobits.com"
+    },
+    {
+     "label": "How we can cooperate",
+     "url": "/products/bio-life-science/#cooperate"
+    }
+   ],
+   "name": "Bio and Life Science",
+   "platforms": [
+    "Research briefings and advisory, not a clinical product"
+   ],
+   "slug": "bio-life-science",
+   "status": "building",
+   "status_label": "Building",
+   "what": "Sourced evidence reviews, trial landscape research, DNA and mRNA briefings, and security consulting."
+  },
+  {
+   "categories": [
+    "Research"
+   ],
+   "links": [
+    {
+     "label": "Write to rickard@kumobits.com",
+     "url": "mailto:rickard@kumobits.com"
+    }
+   ],
+   "name": "Command and Control",
+   "platforms": [
+    "Internal operations shell"
+   ],
+   "slug": "cnc",
+   "status": "live",
+   "status_label": "Live internally",
+   "what": "Operations shell for a fleet of specialist agents. Live internally at version 76.7. Not a public signup product."
   },
   {
    "categories": [
