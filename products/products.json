@@ -16,6 +16,10 @@
     {
      "label": "Write to rickard@kumobits.com",
      "url": "mailto:rickard@kumobits.com"
+    },
+    {
+     "label": "Open Prospekto",
+     "url": "https://prospekto.kumobits.com/"
     }
    ],
    "name": "Prospekto",
