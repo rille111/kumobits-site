@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kumobits.com/games/sitemap.xml
+Sitemap: https://kumobits.com/research/sitemap.xml
