@@ -76,6 +76,25 @@
   },
   {
    "categories": [
+    "Research"
+   ],
+   "links": [
+    {
+     "label": "Write to rickard@kumobits.com",
+     "url": "mailto:rickard@kumobits.com"
+    }
+   ],
+   "name": "Equipment Templates",
+   "platforms": [
+    "Packs for AI bots, characters and personas"
+   ],
+   "slug": "equipment-templates",
+   "status": "building",
+   "status_label": "Building",
+   "what": "Named equipment packs that stand up a new AI bot, character or persona with the right skills, tools, memory and comms from day one."
+  },
+  {
+   "categories": [
     "Web Apps"
    ],
    "links": [],
